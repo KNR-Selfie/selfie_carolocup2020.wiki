@@ -1,6 +1,6 @@
 
 # List of actions and Messages
-
+All of them are contained in [this](https://github.com/KNR-Selfie/selfie_carolocup2020/tree/master/src/selfie_msgs) folder
 ## Actions
 
  - `park.action` - used to park in earlier detected spot
