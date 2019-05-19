@@ -3,7 +3,7 @@
 All of them are contained in [this](https://github.com/KNR-Selfie/selfie_carolocup2020/tree/master/src/selfie_msgs) folder
 ## Actions
 
- - `park.action` - used to park in earlier detected spot 
+ - [park.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/park.action) - used to park in earlier detected spot 
 used in nodes:
 
 |  |values|additional description|
@@ -11,7 +11,7 @@ used in nodes:
 |goal|
 |result |
 |feedback|
- - `parking.action`
+ - [parking.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/parking.action)
 used in nodes:
 
 |  |values|additional description|
@@ -20,7 +20,7 @@ used in nodes:
 ||bool park|?|
 |result |bool done|
 |feedback|float32 distance|
- - `search.action` - used to detect free places  
+ - [search.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/search.action) - used to detect free places  
 used in nodes: 'detect_parking_spot'
 
 |  |values|additional description|
@@ -32,12 +32,12 @@ used in nodes: 'detect_parking_spot'
 
 
 ## Messages
-- 'PolygonArray'
+- [PolygonArray](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/msg/PolygonArray.msg)
 
 |type|name|
 |--|--|
 |geometry_msgs/Polygon[]|polygons|
-- 'RoadMarkings' -Polynomial coefficients for fitted lines, starting from the constant term
+- [RoadMarkings](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/msg/RoadMarkings.msg) -Polynomial coefficients for fitted lines, starting from the constant term
 
 
 |type|name|
@@ -45,4 +45,4 @@ used in nodes: 'detect_parking_spot'
 |float32[]|left_line|
 |float32[]|center_line|
 |float32[]|right_line|
-- 'ParkingInfo' 
+- [ParkingInfo](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/msg/ParkingInfo.msg)
