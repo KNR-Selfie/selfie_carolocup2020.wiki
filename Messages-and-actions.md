@@ -3,7 +3,8 @@
 All of them are contained in [this](https://github.com/KNR-Selfie/selfie_carolocup2020/tree/master/src/selfie_msgs) folder
 ## Actions
 
- - `park.action` - used to park in earlier detected spot
+ - `park.action` - used to park in earlier detected spot 
+used in nodes:
 
 |  |values|additional description|
 |--|--|--|
@@ -11,6 +12,7 @@ All of them are contained in [this](https://github.com/KNR-Selfie/selfie_caroloc
 |result |
 |feedback|
  - `parking.action`
+used in nodes:
 
 |  |values|additional description|
 |--|--|--|
@@ -18,7 +20,8 @@ All of them are contained in [this](https://github.com/KNR-Selfie/selfie_caroloc
 ||bool park|?|
 |result |bool done|
 |feedback|float32 distance|
- - `search.action` - used to detect free places
+ - `search.action` - used to detect free places  
+used in nodes: 'detect_parking_spot'
 
 |  |values|additional description|
 |--|--|--|
@@ -29,3 +32,17 @@ All of them are contained in [this](https://github.com/KNR-Selfie/selfie_caroloc
 
 
 ## Messages
+- 'PolygonArray'
+
+|type|name|
+|--|--|
+|geometry_msgs/Polygon[]|polygons|
+- 'RoadMarkings' -Polynomial coefficients for fitted lines, starting from the constant term
+
+
+|type|name|
+|--|--|
+|float32[]|left_line|
+|float32[]|center_line|
+|float32[]|right_line|
+- 'ParkingInfo' 
