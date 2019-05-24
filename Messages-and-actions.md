@@ -3,6 +3,7 @@
 # List of actions and Messages
 All of them are contained in [this](https://github.com/KNR-Selfie/selfie_carolocup2020/tree/master/src/selfie_msgs) folder
 ## Actions
+List of enums used in action_status is [here](https://github.com/KNR-Selfie/selfie_carolocup2020/wiki/action_status-enums)
 
  - [park.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/park.action) - used to park in earlier detected spot 
 used in nodes:
