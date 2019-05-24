@@ -1,4 +1,5 @@
 
+
 # List of actions and Messages
 All of them are contained in [this](https://github.com/KNR-Selfie/selfie_carolocup2020/tree/master/src/selfie_msgs) folder
 ## Actions
@@ -8,28 +9,36 @@ used in nodes:
 
 |  |values|additional description|
 |--|--|--|
-|goal|
-|result |
-|feedback|
+|goal|geometry_msgs/Polygon parking_spot|minimal length of parking spot|
+||bool park|
+|result |bool done||
+|feedback|float32 distance ||
+||uint32 action_status|one of enums describing state|
  - [parking.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/parking.action)
-used in nodes:
-
-|  |values|additional description|
-|--|--|--|
-|goal|geometry_msgs/Polygon parking_spot|4 points describing location of found spot|
-||bool park|?|
-|result |bool done|
-|feedback|float32 distance|
- - [search.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/search.action) - used to detect free places  
+ used to detect free places  and navigate in parking zone
 used in nodes: 'detect_parking_spot'
 
 |  |values|additional description|
 |--|--|--|
 |goal|float32 min_spot_lenght|minimal length of parking spot|
 |result |geometry_msgs/Polygon parking_spot|4 points describing location of found spot|
-|feedback|float32 distance_to_first_place<br>string info||
+|feedback|uint32 action_status|one of enums describing state|
 
+- [starting.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/starting.action)
 
+|  |values|additional description|
+|--|--|--|
+|goal|float32 distance|distance to cover|
+|result |uint32 drive_mode|according to pressed button choose current mode|
+|feedback|uint32 action_status|one of enums describing state|
+
+- [driving.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/driving.action)
+
+|  |values|additional description|
+|--|--|--|
+|goal|bool mode||
+|result | float32 place_size||
+|feedback|uint32 action_status|one of enums describing state|
 
 ## Messages
 - [PolygonArray](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/msg/PolygonArray.msg)
