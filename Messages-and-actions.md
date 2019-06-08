@@ -15,7 +15,7 @@ used in nodes:
 |result |bool done||
 |feedback|float32 distance ||
 ||uint32 action_status|one of enums describing state|
- - [parking.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/parking.action)
+ - [search.action](https://github.com/KNR-Selfie/selfie_carolocup2020/blob/master/src/selfie_msgs/action/search.action)
  used to detect free places  and navigate in parking zone
 used in nodes: 'detect_parking_spot'
 
