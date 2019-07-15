@@ -38,7 +38,7 @@ used in nodes: 'detect_parking_spot'
 |  |values|additional description|
 |--|--|--|
 |goal|bool mode||
-|result | float32 place_size||
+|result | bool parking_area||
 |feedback|uint32 action_status|one of enums describing state|
 
 ## Messages
